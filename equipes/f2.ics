@@ -27,7 +27,7 @@ UID:game-417915@volleyavenches.ch
 DTSTAMP:20260921T183000Z
 DTSTART:20260921T183000Z
 DTEND:20260921T203000Z
-SUMMARY:Volley Avenches F2 - Volley Muri Bern (Mobiliar Volley Cup)
+SUMMARY:Volley Avenches F2 - Volley Muri Bern (Mobilière Volley Cup)
 LOCATION:Halle des sports "Sous-Ville" 2\, Route de Sous-Ville\, 1580 Avenc
  hes
 GEO:46.8788125;7.0355625
@@ -162,8 +162,8 @@ GEO:46.9733864;7.1967656
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Schmittengässli, Schulhau
  sstrasse, 3210 Kerzers";X-APPLE-RADIUS=10;X-TITLE="Schmittengässli":geo:4
  6.9733864,7.1967656
-DESCRIPTION:https://www.openstreetmap.org/?mlat=46.9733864&mlon=7.1967656&z
- oom=17
+DESCRIPTION:Résultat : 3 - 0\nhttps://www.openstreetmap.org/?mlat=46.97338
+ 64&mlon=7.1967656&zoom=17
 END:VEVENT
 BEGIN:VEVENT
 UID:game-409783@volleyavenches.ch
