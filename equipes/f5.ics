@@ -164,8 +164,8 @@ GEO:46.9504702;7.0737774
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Salle polyvalente la Jordi
  la, chemin de la Vieille laiterie , 1789 Lugnorre";X-APPLE-RADIUS=10;X-TIT
  LE="Salle polyvalente la Jordila":geo:46.9504702,7.0737774
-DESCRIPTION:https://www.openstreetmap.org/?mlat=46.9504702&mlon=7.0737774&z
- oom=17
+DESCRIPTION:Résultat : 3 - 1\nhttps://www.openstreetmap.org/?mlat=46.95047
+ 02&mlon=7.0737774&zoom=17
 END:VEVENT
 BEGIN:VEVENT
 UID:game-409665@volleyavenches.ch
