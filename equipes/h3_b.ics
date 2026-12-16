@@ -154,6 +154,21 @@ DESCRIPTION:https://www.openstreetmap.org/?mlat=46.8788125&mlon=7.0355625&z
  oom=17
 END:VEVENT
 BEGIN:VEVENT
+UID:game-425933@volleyavenches.ch
+DTSTAMP:20270106T194500Z
+DTSTART:20270106T194500Z
+DTEND:20270106T214500Z
+SUMMARY:Volley Avenches H3B - VBC Fribourg H2 (Coupe)
+LOCATION:Halle des sports "Sous-Ville" 1\, Route de Sous-Ville\, 1580 Avenc
+ hes
+GEO:46.8788125;7.0355625
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Halle des sports ^'Sous-Vi
+ lle^' 1, Route de Sous-Ville, 1580 Avenches";X-APPLE-RADIUS=10;X-TITLE="Ha
+ lle des sports ^'Sous-Ville^' 1":geo:46.8788125,7.0355625
+DESCRIPTION:https://www.openstreetmap.org/?mlat=46.8788125&mlon=7.0355625&z
+ oom=17
+END:VEVENT
+BEGIN:VEVENT
 UID:game-409595@volleyavenches.ch
 DTSTAMP:20270108T200000Z
 DTSTART:20270108T200000Z
